@@ -6,11 +6,15 @@ Minify your js, css and html files to save transmit bandwidth. Calls each of the
 - **CSS:** [clean-css](https://github.com/jakubpawlowicz/clean-css) v5.3.3
 - **HTML:** [html-minifier](http://kangax.github.io/html-minifier/) v4.0.0
 
+> Note: Nu-Minify uses clean-css v5.x (currently v5.3.3), while the original VS Code Minify extension used clean-css v3.4.21. clean-css v5 introduced major internal and behavioral differences, so CSS output can change even with the same configuration. Options such as `rebase`, `restructuring`, and `aggressiveMerging` may have stronger or different effects compared to v3, so confirm the results that best fit your project.
+
 Run the file minifier with **F1** `Minify`.
 
 Folders containing Javascript and CSS file can be minified to a single file (to `{dirname}.min.[css|js]`) with **F1** `Minify Directory`. It is acceptable to have a single directory minified for both Javascript and CSS.
 
 Optionally runs minify on save when a matching minified file (and/or directory) already exists. Enable in your user or workspace settings. The setting defaults are shown below:
+
+The following settings are shown as examples. Some options originate from clean-css v3 and may behave differently or be ignored in v5.
 
 ```json
 "minify.minifyExistingOnSave": false,
