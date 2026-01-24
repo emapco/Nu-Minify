@@ -1,3 +1,7 @@
+### 0.5.3: 23 January 2026
+* Update dependencies
+  * [terser](https://github.com/terser-js/terser) v5.46.0
+
 ### 0.5.2: 15 September 2025
 * Update dependencies
   * [terser](https://github.com/terser-js/terser) v5.44.0

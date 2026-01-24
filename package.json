@@ -2,7 +2,7 @@
   "name": "nu-minify",
   "displayName": "Nu-Minify",
   "description": "Minify for VS Code. Minify with command, and (optionally) re-minify on save. HookyQR.minify fork with ES6+ support.",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "publisher": "emapco",
   "engines": {
     "vscode": "^1.6.0"
@@ -665,11 +665,11 @@
     }
   },
   "devDependencies": {
-    "vscode": "~1.1.30"
+    "vscode": "~1.1.37"
   },
   "license": "MIT",
   "dependencies": {
-    "terser": "^5.44.0",
+    "terser": "^5.46.0",
     "clean-css": "^5.3.3",
     "html-minifier": "^4.0.0"
   },
