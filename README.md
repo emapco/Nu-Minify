@@ -1,4 +1,6 @@
-# minify for VS Code
+# Nu-Minify for VS Code
+
+> This is a [HookyQR/VSCodeMinify](https://marketplace.visualstudio.com/items?itemName=HookyQR.minify) fork with updated dependencies for modern JavaScript and CSS minification.
 
 Minify your js, css and html files to save transmit bandwidth. Calls each of the minifiers directly, allowing settings to be passed:
 

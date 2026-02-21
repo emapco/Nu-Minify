@@ -1,6 +1,5 @@
-### 0.5.3: 23 January 2026
-* Update dependencies
-  * [terser](https://github.com/terser-js/terser) v5.46.0
+### 0.5.4: 23 January 2026
+* Update logo and README to clarify this is a HookyQR/VSCodeMinify fork
 
 ### 0.5.2: 15 September 2025
 * Update dependencies
